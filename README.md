@@ -1,4 +1,4 @@
-# Gather & Grain — Food Order Management System
+# TVK — Food Order Management System
 
 A full-stack food ordering application built with **React + Django REST Framework + MySQL**. SQLite is available as a zero-configuration local fallback.
 
